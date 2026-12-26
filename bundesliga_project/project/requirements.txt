@@ -1,0 +1,6 @@
+requests
+pandas
+tzdata
+psycopg2-binary
+python-dotenv
+jupyter
